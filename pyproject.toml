@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "redline-ascii"
+version = "0.1.0"
+description = "Render images and video with 95 printable ASCII glyphs and a per-frame U-Net."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "LicenseRef-MITNC-1.1"
+license-files = ["LICENSE", "redline/LICENSE_DEJAVU"]
+dependencies = ["numpy>=1.24", "opencv-python-headless>=4.8", "torch>=2.6"]
+
+[project.scripts]
+redline = "redline.__main__:main"
+
+[project.urls]
+Repository = "https://github.com/Grafiry/redline-ascii"
+
+[tool.setuptools]
+packages = ["redline"]
+
+[tool.setuptools.package-data]
+redline = ["glyphs.bin", "weights/*.npz", "LICENSE_DEJAVU"]

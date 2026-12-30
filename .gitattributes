@@ -1,0 +1,4 @@
+*.npz binary
+*.bin binary
+*.png binary
+*.py text eol=lf
